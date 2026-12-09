@@ -21,3 +21,4 @@ __pycache__/
 /exclusions.csv
 *.log
 /stage2_predict_help.txt
+/stage3/
