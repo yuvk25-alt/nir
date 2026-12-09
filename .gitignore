@@ -1,0 +1,23 @@
+.venv/
+__pycache__/
+.mplconfig/
+/nnUNet_raw/
+/nnUNet_preprocessed/
+/val13/images/
+/stage2_pilot/input/
+/stage2_pilot/predictions/
+*.nii
+*.nii.gz
+*.pth
+*.npy
+*.npz
+/config.py
+
+# Local experiment outputs and logs
+/val13/case_info/
+/val13/previews/
+/val13_info.csv
+/stage2_pilot/*
+/exclusions.csv
+*.log
+/stage2_predict_help.txt
