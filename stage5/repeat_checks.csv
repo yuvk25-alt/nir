@@ -1,0 +1,9 @@
+layer,target,exact_array_equal,max_abs_difference
+decoder.stages.4,tumor,True,0.0
+decoder.stages.4,shell,True,0.0
+decoder.stages.3,tumor,True,0.0
+decoder.stages.3,shell,True,0.0
+decoder.stages.2,tumor,True,0.0
+decoder.stages.2,shell,True,0.0
+decoder.stages.1,tumor,True,0.0
+decoder.stages.1,shell,True,0.0
