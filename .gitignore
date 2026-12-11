@@ -22,3 +22,4 @@ __pycache__/
 *.log
 /stage2_predict_help.txt
 /stage3/
+/stage4/completed.json

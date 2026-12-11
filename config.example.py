@@ -6,6 +6,8 @@ NNUNET_RESULTS = Path(r"C:\path\to\nnUNet_results")
 WORK_DIR = Path(__file__).resolve().parent
 MODEL_DIR = NNUNET_RESULTS / "Dataset502_MSDLung" / "nnUNetTrainer__nnUNetPlans__3d_fullres"
 RANDOM_SEED = 42
+SHELL_MM = 2.0
+MARGIN_MM = 10.0
 
 
 def configure_nnunet():
